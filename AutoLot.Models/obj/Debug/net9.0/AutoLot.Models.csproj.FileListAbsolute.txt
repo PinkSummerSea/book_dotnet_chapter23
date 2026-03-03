@@ -1,0 +1,12 @@
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/bin/Debug/net9.0/AutoLot.Models.deps.json
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/bin/Debug/net9.0/AutoLot.Models.dll
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/bin/Debug/net9.0/AutoLot.Models.pdb
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/AutoLot.Models.csproj.AssemblyReference.cache
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/AutoLot.Models.GeneratedMSBuildEditorConfig.editorconfig
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/AutoLot.Models.AssemblyInfoInputs.cache
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/AutoLot.Models.AssemblyInfo.cs
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/AutoLot.Models.csproj.CoreCompileInputs.cache
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/AutoLot.Models.dll
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/refint/AutoLot.Models.dll
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/AutoLot.Models.pdb
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Models/obj/Debug/net9.0/ref/AutoLot.Models.dll

@@ -1,0 +1,17 @@
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/bin/Debug/net9.0/AutoLot.Dal.deps.json
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/bin/Debug/net9.0/AutoLot.Dal.runtimeconfig.json
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/bin/Debug/net9.0/AutoLot.Dal.dll
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/bin/Debug/net9.0/AutoLot.Dal.pdb
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/bin/Debug/net9.0/AutoLot.Models.dll
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/bin/Debug/net9.0/AutoLot.Models.pdb
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot.Dal.csproj.AssemblyReference.cache
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot.Dal.GeneratedMSBuildEditorConfig.editorconfig
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot.Dal.AssemblyInfoInputs.cache
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot.Dal.AssemblyInfo.cs
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot.Dal.csproj.CoreCompileInputs.cache
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot..ABC3984B.Up2Date
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot.Dal.dll
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/refint/AutoLot.Dal.dll
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot.Dal.pdb
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/AutoLot.Dal.genruntimeconfig.cache
+/Users/xiaojunlin/Coding/book_chapter23/AutoLot.Dal/obj/Debug/net9.0/ref/AutoLot.Dal.dll
